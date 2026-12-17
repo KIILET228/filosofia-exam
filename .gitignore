@@ -1,0 +1,6 @@
+work/
+out/
+pylibs/
+__pycache__/
+*.pyc
+venv_tts/
